@@ -1,0 +1,1158 @@
+{
+  "settings": {
+    "siteName": "Alter",
+    "tagline": "Independent dispatches and essays on education, society, policy, and culture.",
+    "subTagline": "A sanctuary for focused reading, framed with architectural clarity and central editorial stewardship.",
+    "copyrightLine": "© 2026 Alter. Independent dispatches and essays.",
+    "featuredContentId": "post-movement",
+    "updatedAt": "2026-10-05T09:00:00.000Z"
+  },
+  "categories": [
+    {
+      "id": "cat-society",
+      "slug": "society",
+      "label": "Society & Rights",
+      "shortLabel": "Society",
+      "description": "Investigations into public safety, human rights, gender equity, and civic life.",
+      "accentTone": "rust",
+      "sortOrder": 1
+    },
+    {
+      "id": "cat-policy",
+      "slug": "policy",
+      "label": "Policy & Tech",
+      "shortLabel": "Policy",
+      "description": "Audits of public procurement, digital infrastructure, governance, and sustainability.",
+      "accentTone": "verdigris",
+      "sortOrder": 2
+    },
+    {
+      "id": "cat-education",
+      "slug": "education",
+      "label": "Education & Reform",
+      "shortLabel": "Education",
+      "description": "Analysis of schooling quality, examination integrity, and structural budget reform.",
+      "accentTone": "indigo",
+      "sortOrder": 3
+    }
+  ],
+  "items": [
+    {
+      "id": "post-movement",
+      "slug": "the-country-half-its-people-cannot-freely-move-through",
+      "kind": "essay",
+      "dispatchNumber": "04",
+      "categoryId": "cat-society",
+      "categorySlug": "society",
+      "categoryLabel": "Society & Rights",
+      "authorName": "Alter Editorial Desk",
+      "authorRole": "Investigative Reporting",
+      "visualMode": "monochrome",
+      "title": "The Country Half Its People Cannot Freely Move Through: Patriarchy, Harassment, and the Family Travel Trap",
+      "shortTitle": "The Country Half Its People Cannot Freely Move Through",
+      "subtitle": "Patriarchy, Sexual Violence, and the Retreat from Public Space in Bangladesh",
+      "excerpt": "In the streets, villages, and transit corridors of Bangladesh in 2026, women and children navigate relentless uncertainty. Police filings rose 27% in 2025 while conviction rates stayed near 3%, forcing families into quiet withdrawal from public life.",
+      "coverImageUrl": "/src/assets/images/walkway-mono.webp",
+      "coverImageAlt": "High-contrast monochrome colonnade walkway in South Asia showing sunlit concrete arches and stark geometric shadows.",
+      "coverImageCredit": "Editorial visual study · Alter Archive",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Introduction: A National Emergency in the Making"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the streets, villages, and even homes of Bangladesh in 2026, women and children live in persistent uncertainty. No neighbourhood guarantees safety, and no hour of the day removes the threat of street harassment or sexual assault. Police records documented 7,068 rape cases filed nationwide in 2025—up more than 27% from 5,570 in 2024—with nearly 70% of victims under 18."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alongside formal filings, human rights monitors compiling published media reports tracked 786 documented rape and gang-rape cases in 2025, a 52.3% rise over the previous year. Survey research by ActionAid indicates 84% of women face sexual harassment in public spaces and 76% of female students report harassment on campuses or commutes. Together, these realities force women and entire families into retreating from public mobility."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Patriarchal Foundation: Structural Inequality and Impunity"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bangladesh ranked 131st out of 162 countries on the UNFPA Gender Inequality Index. While statutory penalties look severe on paper, enforcement breaks down across investigation, evidence handling, and prolonged tribunal queues. More than 150,000 cases remain pending in Women and Children Repression Prevention Tribunals despite a statutory 180-day trial deadline."
+        },
+        {
+          "type": "quote",
+          "text": "Without dismantling social tolerance for victim-blaming and expanding dedicated tribunals, paper laws simply delay justice past the point where survivors can endure.",
+          "attribution": "Kamrun Nahar, Women's Affairs Reform Commission"
+        },
+        {
+          "type": "paragraph",
+          "text": "Court monitoring cited by Police, Supreme Court, and BRAC researchers places conviction rates at roughly 2.61% for women-related cases and 0.52% for child-related cases—leaving close to 70% ending in acquittal or discharge after five-year trial delays."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Everyday Terror of Public Space and Transit"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mobility determines access to schooling, wages, healthcare, and civic life. A 2024 BRAC study found 79% of women experienced harassment on public transport, 60% reported lasting psychological trauma, and one in six faced abuse daily. In a March–April 2025 cross-sectional study of 504 women, only 16% reported feeling safe outdoors and 60% said family restrictions or fear prevented them from going out alone."
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "79% of surveyed female commuters encountered harassment in buses and transit hubs (BRAC, 2024).",
+            "46.1% of female university students reported digital or cyber harassment compounding street risk.",
+            "Only ~30% of incidents are ever formally reported due to fear of retaliation and stigma."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Deterrence Effect on Families and Travel"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fear reshapes household economics and tourism alike. Families cancel inter-district journeys after dark, parents pull daughters out of evening tutoring, and international advisories routinely warn solo travelers. Even domestic tourism corridors such as Cox's Bazar and highway transit routes along Dhaka–Tangail saw high-profile assaults intensify family reluctance."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Conclusion: Structural Reform Over Polite Silence"
+        },
+        {
+          "type": "paragraph",
+          "text": "Safety in public space cannot be achieved through curfews on women or symbolic pink-bus quotas alone. Ending the retreat from public life requires fast-track tribunal capacity, witness protection, digital evidence modernization, survivor-centered policing, and comprehensive civic education confronting misogyny early."
+        }
+      ],
+      "bodyHeadings": [
+        {
+          "id": "introduction-a-national-emergency-in-the-making",
+          "level": 2,
+          "text": "Introduction: A National Emergency in the Making"
+        },
+        {
+          "id": "the-patriarchal-foundation-structural-inequality-and-impunity",
+          "level": 2,
+          "text": "The Patriarchal Foundation: Structural Inequality and Impunity"
+        },
+        {
+          "id": "the-everyday-terror-of-public-space-and-transit",
+          "level": 2,
+          "text": "The Everyday Terror of Public Space and Transit"
+        },
+        {
+          "id": "the-deterrence-effect-on-families-and-travel",
+          "level": 2,
+          "text": "The Deterrence Effect on Families and Travel"
+        },
+        {
+          "id": "conclusion-structural-reform-over-polite-silence",
+          "level": 2,
+          "text": "Conclusion: Structural Reform Over Polite Silence"
+        }
+      ],
+      "stats": [
+        {
+          "value": "7,068",
+          "label": "Rape Cases Filed (2025)",
+          "note": "Up 27% YoY; ~70% victims under 18"
+        },
+        {
+          "value": "84%",
+          "label": "Public Harassment Rate",
+          "note": "ActionAid national survey"
+        },
+        {
+          "value": "~3%",
+          "label": "Rape Conviction Rate",
+          "note": "Over 150,000 cases pending"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bangladesh Police & Tribunal Monitoring Data (2024–2025)",
+          "publisher": "Supreme Court / BRAC Review",
+          "year": "2025"
+        },
+        {
+          "label": "Ain o Salish Kendra (ASK) Human Rights Documentation",
+          "publisher": "ASK Annual Report",
+          "year": "2026"
+        },
+        {
+          "label": "Public Transport Harassment Study (79% prevalence)",
+          "publisher": "BRAC",
+          "year": "2024"
+        },
+        {
+          "label": "Gender Inequality Index (Rank 131 / 162)",
+          "publisher": "UNFPA",
+          "year": "2025"
+        }
+      ],
+      "readTimeMinutes": 3,
+      "featured": true,
+      "sensitivityNote": "Content Note: This investigation discusses sexual violence, assault statistics, and judicial impunity.",
+      "asOfNote": "Data verified through October 2026",
+      "status": "published",
+      "version": 1,
+      "publishedAt": "2026-10-05T08:00:00.000Z",
+      "updatedAt": "2026-10-05T08:00:00.000Z",
+      "createdAt": "2026-10-01T10:00:00.000Z"
+    },
+    {
+      "id": "post-period",
+      "slug": "why-does-half-the-population-bleed-in-silence",
+      "kind": "essay",
+      "dispatchNumber": "03",
+      "categoryId": "cat-society",
+      "categorySlug": "society",
+      "categoryLabel": "Society & Health",
+      "authorName": "Alter Editorial Desk",
+      "authorRole": "Public Health & Culture",
+      "visualMode": "illustration",
+      "title": "Why Does Half the Population Bleed in Silence? The Period Chapter Classrooms Forgot to Teach",
+      "shortTitle": "Why Does Half the Population Bleed in Silence?",
+      "subtitle": "Every month, roughly half the people in South Asia of reproductive age navigate a normal biological cycle still treated as unmentionable.",
+      "excerpt": "Only 32% of adolescent girls in Bangladesh knew about menstruation before their first period, and just 6% of schools deliver real hygiene instruction. Breaking shorom-lojja begins with every brother, father, and partner.",
+      "coverImageUrl": "/src/assets/images/period-crescent.webp",
+      "coverImageAlt": "Monochrome still life of dried botanical stems and curved folded archival paper casting a crescent shadow on stone.",
+      "coverImageCredit": "Editorial visual study · Alter Archive",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Question Nobody Asks Out Loud"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every single month, roughly half the population of reproductive age across Bangladesh and South Asia experiences menstruation—a normal, unremarkable biological process essential to human life. Yet in classrooms, households, and corner pharmacies, the subject remains wrapped in euphemism and enforced secrecy."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Shorom-Lojja: The Shame We Inherited"
+        },
+        {
+          "type": "paragraph",
+          "text": "Growing up, girls quickly learn the cultural boundary of shorom-lojja—social shame enforced not by biology, but by silence. Restrictions around kitchens, prayer spaces, bathing schedules, and speaking aloud around male relatives teach children to treat a natural cycle as something unclean or hidden."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Textbook Chapter That Exists on Paper Only"
+        },
+        {
+          "type": "paragraph",
+          "text": "Biology textbooks include reproductive health chapters, yet classrooms and coaching centers routinely skip them under the unspoken rule that untested chapters do not belong on board exams. Nationally, only 6% of schools provide structured menstrual hygiene education."
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "32% of adolescent girls knew what menstruation was before their first period (UNICEF).",
+            "69% felt frightened or distressed when it began without prior explanation.",
+            "Roughly 1 in 3 girls miss an average of 2.5 school days every month due to lack of water, locks, and disposal bins.",
+            "More than half of surveyed women in Bangladesh limit daily outdoor activity during menstruation."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Silence Actually Costs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Silence is not merely awkward—it carries measurable educational, medical, and logistical penalties. Inadequate sanitation during monsoon floods forces reliance on damp cloth and risks urinary and reproductive tract infections. Meanwhile, corner-shop supply chains still hand sanitary pads across counters wrapped in opaque black polythene or newspaper as though they were contraband."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Not a Girls' Issue: A Practical Checklist for Men"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cultural norms shift fastest when brothers, fathers, sons, and partners refuse to treat menstruation as taboo. Normalized awareness inside households turns shame into straightforward domestic care."
+        },
+        {
+          "type": "list",
+          "style": "ordered",
+          "items": [
+            "Learn the biological basics without relying on mothers or sisters to teach you in whispers.",
+            "Use the plain word without euphemism or embarrassment in front of younger relatives.",
+            "Keep emergency sanitary supplies stocked in shared household bathrooms and travel bags.",
+            "Buy pads openly at pharmacies without asking for black concealment bags.",
+            "Take severe cramps and fatigue seriously instead of dismissing discomfort as moodiness."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Last Word"
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2021 National Menstrual Hygiene Management Strategy laid clear targets for school facilities and training. Policy delivers infrastructure, but families dismantle stigma—one ordinary, unashamed conversation at a time."
+        }
+      ],
+      "bodyHeadings": [
+        {
+          "id": "the-question-nobody-asks-out-loud",
+          "level": 2,
+          "text": "The Question Nobody Asks Out Loud"
+        },
+        {
+          "id": "shorom-lojja-the-shame-we-inherited",
+          "level": 2,
+          "text": "Shorom-Lojja: The Shame We Inherited"
+        },
+        {
+          "id": "the-textbook-chapter-that-exists-on-paper-only",
+          "level": 2,
+          "text": "The Textbook Chapter That Exists on Paper Only"
+        },
+        {
+          "id": "what-silence-actually-costs",
+          "level": 2,
+          "text": "What Silence Actually Costs"
+        },
+        {
+          "id": "not-a-girls-issue-a-practical-checklist-for-men",
+          "level": 2,
+          "text": "Not a Girls' Issue: A Practical Checklist for Men"
+        },
+        {
+          "id": "the-last-word",
+          "level": 2,
+          "text": "The Last Word"
+        }
+      ],
+      "stats": [
+        {
+          "value": "32%",
+          "label": "Pre-Menarche Awareness",
+          "note": "UNICEF National Survey"
+        },
+        {
+          "value": "6%",
+          "label": "Schools Teaching Hygiene",
+          "note": "Untested textbook chapters skipped"
+        },
+        {
+          "value": "2.5 Days",
+          "label": "Monthly School Absence",
+          "note": "Experienced by ~1 in 3 girls"
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Hygiene Survey & MHM Strategy Review",
+          "publisher": "UNICEF & Govt. of Bangladesh",
+          "year": "2021–2022"
+        },
+        {
+          "label": "Menstrual Health & Education Attendance Brief",
+          "publisher": "World Bank",
+          "year": "2017"
+        },
+        {
+          "label": "Adolescent Menstrual Stigma in Rural South Asia",
+          "publisher": "Global Health Action / Wiley",
+          "year": "2021–2026"
+        }
+      ],
+      "readTimeMinutes": 3,
+      "featured": false,
+      "asOfNote": "Published September 2026",
+      "status": "published",
+      "version": 1,
+      "publishedAt": "2026-09-09T10:00:00.000Z",
+      "updatedAt": "2026-09-09T10:00:00.000Z",
+      "createdAt": "2026-09-05T10:00:00.000Z"
+    },
+    {
+      "id": "post-tabs",
+      "slug": "free-tabs-for-ssc-toppers",
+      "kind": "article",
+      "dispatchNumber": "02",
+      "categoryId": "cat-policy",
+      "categorySlug": "policy",
+      "categoryLabel": "Policy & Tech",
+      "authorName": "Alter Editorial Desk",
+      "authorRole": "Technology & Governance",
+      "visualMode": "illustration",
+      "title": "Free Tabs for SSC Toppers: A Good Idea Bangladesh Has Failed to Execute Before — Will 2026 Be Different?",
+      "shortTitle": "Free Tabs for SSC Toppers",
+      "subtitle": "Reading the newly announced SSC 2026 device giveaway against the Doel laptop failure and an unresolved e-waste crisis.",
+      "excerpt": "A sudden September pledge to award devices to 116,676 SSC GPA-5 achievers revives painful memories of the Doel laptop collapse—and raises urgent questions on procurement transparency and e-waste.",
+      "coverImageUrl": "/src/assets/images/tabs-exploded.webp",
+      "coverImageAlt": "Overhead editorial still life of matte black circuit boards, microchip wafers, and aluminum tablet frames on limestone paper.",
+      "coverImageCredit": "Editorial visual study · Alter Archive",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Was Actually Announced"
+        },
+        {
+          "type": "paragraph",
+          "text": "On September 1, 2026, Education Minister ANM Ehsanul Haque Milon announced at KUET that the government would distribute free tablets to all SSC 2026 GPA-5 achievers—roughly 116,676 students nationwide, down from 139,032 in 2025 as the overall pass rate dropped to 62.25%. Within hours that same evening, a Facebook clarification pivoted the pledge to laptops exclusively for \"Golden GPA-5\" scorers."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bangladesh Has Run This Experiment Before"
+        },
+        {
+          "type": "paragraph",
+          "text": "Free state hardware giveaways carry heavy historical baggage. In 2011, the state-owned Telephone Shilpa Sangstha (TSS) launched the subsidized Doel laptop initiative. Plagued by 83% early battery-failure complaints, brittle keyboards, and outdated netbook specs, production quietly wound down by 2016—leaving taxpayers questioning value for money even a decade later."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Part Nobody's Talking About Yet: E-Waste in Three Years"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shipping over 100,000 low-cost consumer devices without an end-of-life recovery contract feeds directly into Bangladesh's unresolved electronic waste crisis."
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Bangladesh generates roughly 3 million tonnes of e-waste annually, growing nearly 20% each year.",
+            "Under 10% of discarded electronics are processed through formal recycling channels (VOICE / APC 2026).",
+            "Zero out of 15 surveyed manufacturers and importers operated active consumer take-back collection points.",
+            "An estimated US$200–221 million in recoverable raw materials is lost annually to informal burning and acid leaching.",
+            "Enforcement of the Hazardous Waste (E-Waste) Management Rules 2021 remains sporadic outside Dhaka."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Hardware Viability vs. The Spec Sheet That Sank Doel"
+        },
+        {
+          "type": "paragraph",
+          "text": "The earliest Doel Primary shipped with a VIA 8650 800MHz chip and 512MB RAM—unusable even for basic web browsers within two years. In 2026, any state-procured student laptop intended for coding, spreadsheets, or AI coursework requires an honest baseline: modern multi-core silicon, at least 8GB RAM (16GB preferred), and NVMe SSD storage rather than eMMC or spinning disks."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Doing It With a Plan Would Require"
+        },
+        {
+          "type": "list",
+          "style": "ordered",
+          "items": [
+            "Open competitive tender with published minimum hardware specifications before vendor selection.",
+            "Full disclosure of unit cost, total budget allocation, and recurring maintenance funding.",
+            "Mandatory 3-year parts warranty with district-level repair centers.",
+            "Binding Extended Producer Responsibility (EPR) take-back and battery recycling clauses.",
+            "Independent pre-delivery hardware audit rather than ceremonial launch photos."
+          ]
+        }
+      ],
+      "bodyHeadings": [
+        {
+          "id": "what-was-actually-announced",
+          "level": 2,
+          "text": "What Was Actually Announced"
+        },
+        {
+          "id": "bangladesh-has-run-this-experiment-before",
+          "level": 2,
+          "text": "Bangladesh Has Run This Experiment Before"
+        },
+        {
+          "id": "the-part-nobody-s-talking-about-yet-e-waste-in-three-years",
+          "level": 2,
+          "text": "The Part Nobody's Talking About Yet: E-Waste in Three Years"
+        },
+        {
+          "id": "hardware-viability-vs-the-spec-sheet-that-sank-doel",
+          "level": 2,
+          "text": "Hardware Viability vs. The Spec Sheet That Sank Doel"
+        },
+        {
+          "id": "what-doing-it-with-a-plan-would-require",
+          "level": 2,
+          "text": "What Doing It With a Plan Would Require"
+        }
+      ],
+      "stats": [
+        {
+          "value": "116,676",
+          "label": "SSC 2026 GPA-5 Achievers",
+          "note": "Down from 139,032 in 2025"
+        },
+        {
+          "value": "3M Tonnes",
+          "label": "Annual National E-Waste",
+          "note": "Growing ~20% per year"
+        },
+        {
+          "value": "<10%",
+          "label": "Formally Recycled",
+          "note": "0/15 brands offer take-back"
+        }
+      ],
+      "sources": [
+        {
+          "label": "SSC 2026 Device Announcement & Policy Revisions",
+          "publisher": "The Business Standard / Daily Star",
+          "year": "2026"
+        },
+        {
+          "label": "Doel Laptop Project Assessment & Archived Specifications",
+          "publisher": "TSS / IEOM Society",
+          "year": "2011–2026"
+        },
+        {
+          "label": "E-Waste Recycling & Value Recovery Report",
+          "publisher": "VOICE / APC / IndexBox",
+          "year": "2026"
+        }
+      ],
+      "readTimeMinutes": 3,
+      "featured": false,
+      "asOfNote": "Reporting cutoff: September 3, 2026",
+      "status": "published",
+      "version": 1,
+      "publishedAt": "2026-09-09T07:00:00.000Z",
+      "updatedAt": "2026-09-09T07:00:00.000Z",
+      "createdAt": "2026-09-03T12:00:00.000Z"
+    },
+    {
+      "id": "post-collapse",
+      "slug": "the-silent-collapse",
+      "kind": "criticism",
+      "dispatchNumber": "01",
+      "categoryId": "cat-education",
+      "categorySlug": "education",
+      "categoryLabel": "Education & Reform",
+      "authorName": "Alter Editorial Desk",
+      "authorRole": "Education Policy",
+      "visualMode": "illustration",
+      "title": "The Silent Collapse",
+      "shortTitle": "The Silent Collapse",
+      "subtitle": "How the 2025 HSC Exam Debacle Exposed the Broken Foundation of Bangladesh's Education System",
+      "excerpt": "A 58.83% national pass rate—the lowest in 21 years—and a 310% surge in zero-pass colleges exposed decades of inflated grades, chronic underfunding, and coaching dependency.",
+      "coverImageUrl": "/assets/images/silent-collapse-cover.jpg",
+      "coverImageAlt": "The Silent Collapse editorial artwork depicting an empty examination hall overlaid with a red downward trajectory and 58.83% pass rate and 202 zero-pass colleges statistics.",
+      "coverImageCredit": "Editorial artwork · The Silent Collapse",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Shattered Illusion"
+        },
+        {
+          "type": "paragraph",
+          "text": "For two decades, rising pass rates and record GPA-5 counts reassured policymakers that public secondary education was moving forward. The 2025 Higher Secondary Certificate (HSC) results shattered that narrative: the national pass rate fell to 58.83%—its lowest point in 21 years—leaving more than half a million candidates unsuccessful."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Anatomy of a Debacle: 2025 by the Numbers"
+        },
+        {
+          "type": "table",
+          "caption": "HSC 2025 general education board performance compared against recent historical baselines.",
+          "headers": [
+            "Metric",
+            "Prior Baseline",
+            "2025 Result",
+            "Verified Impact"
+          ],
+          "rows": [
+            [
+              "National Pass Rate",
+              "~75% – 80% (varies)",
+              "58.83%",
+              "Lowest in 21 years; 41.17% of candidates failed."
+            ],
+            [
+              "GPA-5 Achievers (General)",
+              "131,376 (2024)",
+              "63,219",
+              "A drop of 68,157 top-tier scores year-on-year."
+            ],
+            [
+              "100% Pass Institutions",
+              "1,388",
+              "345",
+              "Sharp collapse in uniformly passing colleges."
+            ],
+            [
+              "Zero-Pass Institutions",
+              "65",
+              "202",
+              "More than triple the colleges with zero passing students."
+            ]
+          ]
+        },
+        {
+          "type": "trend",
+          "title": "General HSC Pass Rate Trajectory",
+          "metricValue": "58.83%",
+          "metricLabel": "2025 National Pass Rate (21-Year Low)",
+          "points": [
+            80,
+            78,
+            79,
+            75,
+            76,
+            70,
+            65,
+            58.83
+          ],
+          "labels": [
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "sourceNote": "Directional trajectory from historical ~75–80% band down to 58.83% in 2025."
+        },
+        {
+          "type": "quote",
+          "text": "This is the worst result in 21 years. It is frightening for our future. We need to discuss honestly why this is happening.",
+          "attribution": "Sr. Shikha Laetitia Gomes, Principal of Holy Cross College"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why the System Failed the Class of 2025"
+        },
+        {
+          "type": "paragraph",
+          "text": "Three immediate shocks collided inside the exam halls: strict gatekeeper grading in English and ICT, unaddressed learning loss carried forward from shortened pandemic syllabi, and repeated calendar disruptions caused by monsoon flooding in Chattogram and nationwide political upheaval."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Deeper Structural Rot"
+        },
+        {
+          "type": "paragraph",
+          "text": "Beneath exam-year shocks lies chronic fiscal starvation and coaching dependency. Against UNESCO's recommended 4%–6% of GDP for education, Bangladesh allocates roughly 1.8% and spends closer to 1.3%—with 80%–90% absorbed by recurrent salaries before a single lab or rural library is equipped. Meanwhile, university admission tests still reject 91.5% of applicants educated under rote-memorization guidebooks."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to Save Our Future: Radical Reform"
+        },
+        {
+          "type": "list",
+          "style": "ordered",
+          "items": [
+            "Enforce bans on commercial note-guidebooks and dismantle shadow coaching dependency inside schools.",
+            "Transition from high-stakes memorization finals toward continuous classroom assessment.",
+            "Elevate teacher compensation, subject training, and rural posting parity across districts.",
+            "Stabilize the academic calendar so floods and disruptions trigger structured recovery, not syllabus truncation."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Editorial Summary",
+          "text": "Without structural investment in classrooms and teacher quality, Bangladesh risks becoming a nation rich in certificates yet bankrupt in intellect.",
+          "tone": "verdigris"
+        }
+      ],
+      "bodyHeadings": [
+        {
+          "id": "the-shattered-illusion",
+          "level": 2,
+          "text": "The Shattered Illusion"
+        },
+        {
+          "id": "the-anatomy-of-a-debacle-2025-by-the-numbers",
+          "level": 2,
+          "text": "The Anatomy of a Debacle: 2025 by the Numbers"
+        },
+        {
+          "id": "why-the-system-failed-the-class-of-2025",
+          "level": 2,
+          "text": "Why the System Failed the Class of 2025"
+        },
+        {
+          "id": "the-deeper-structural-rot",
+          "level": 2,
+          "text": "The Deeper Structural Rot"
+        },
+        {
+          "id": "how-to-save-our-future-radical-reform",
+          "level": 2,
+          "text": "How to Save Our Future: Radical Reform"
+        }
+      ],
+      "stats": [
+        {
+          "value": "58.83%",
+          "label": "HSC 2025 Pass Rate",
+          "note": "41.17% of candidates failed"
+        },
+        {
+          "value": "202",
+          "label": "Zero-Pass Institutions",
+          "note": "Up from 65 previously"
+        },
+        {
+          "value": "1.3%",
+          "label": "Actual GDP Education Spend",
+          "note": "Vs. UNESCO 4%–6% benchmark"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HSC 2025 General Education Board Result Summary",
+          "publisher": "Ministry of Education Boards",
+          "year": "2025"
+        },
+        {
+          "label": "Public Education Spending vs. UNESCO Benchmarks",
+          "publisher": "CPD / UNESCO",
+          "year": "2025"
+        },
+        {
+          "label": "University Admission Test Pass Rate Review",
+          "publisher": "Public University Admission Archives",
+          "year": "2025"
+        }
+      ],
+      "readTimeMinutes": 3,
+      "featured": false,
+      "asOfNote": "Data verified & arithmetic audited",
+      "status": "published",
+      "version": 1,
+      "publishedAt": "2026-07-09T08:00:00.000Z",
+      "updatedAt": "2026-07-09T08:00:00.000Z",
+      "createdAt": "2026-07-05T08:00:00.000Z"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "rev-post-movement-v1",
+      "contentId": "post-movement",
+      "versionNumber": 1,
+      "statusAtSave": "published",
+      "title": "The Country Half Its People Cannot Freely Move Through: Patriarchy, Harassment, and the Family Travel Trap",
+      "subtitle": "Patriarchy, Sexual Violence, and the Retreat from Public Space in Bangladesh",
+      "excerpt": "In the streets, villages, and transit corridors of Bangladesh in 2026, women and children navigate relentless uncertainty. Police filings rose 27% in 2025 while conviction rates stayed near 3%, forcing families into quiet withdrawal from public life.",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Introduction: A National Emergency in the Making"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the streets, villages, and even homes of Bangladesh in 2026, women and children live in persistent uncertainty. No neighbourhood guarantees safety, and no hour of the day removes the threat of street harassment or sexual assault. Police records documented 7,068 rape cases filed nationwide in 2025—up more than 27% from 5,570 in 2024—with nearly 70% of victims under 18."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alongside formal filings, human rights monitors compiling published media reports tracked 786 documented rape and gang-rape cases in 2025, a 52.3% rise over the previous year. Survey research by ActionAid indicates 84% of women face sexual harassment in public spaces and 76% of female students report harassment on campuses or commutes. Together, these realities force women and entire families into retreating from public mobility."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Patriarchal Foundation: Structural Inequality and Impunity"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bangladesh ranked 131st out of 162 countries on the UNFPA Gender Inequality Index. While statutory penalties look severe on paper, enforcement breaks down across investigation, evidence handling, and prolonged tribunal queues. More than 150,000 cases remain pending in Women and Children Repression Prevention Tribunals despite a statutory 180-day trial deadline."
+        },
+        {
+          "type": "quote",
+          "text": "Without dismantling social tolerance for victim-blaming and expanding dedicated tribunals, paper laws simply delay justice past the point where survivors can endure.",
+          "attribution": "Kamrun Nahar, Women's Affairs Reform Commission"
+        },
+        {
+          "type": "paragraph",
+          "text": "Court monitoring cited by Police, Supreme Court, and BRAC researchers places conviction rates at roughly 2.61% for women-related cases and 0.52% for child-related cases—leaving close to 70% ending in acquittal or discharge after five-year trial delays."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Everyday Terror of Public Space and Transit"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mobility determines access to schooling, wages, healthcare, and civic life. A 2024 BRAC study found 79% of women experienced harassment on public transport, 60% reported lasting psychological trauma, and one in six faced abuse daily. In a March–April 2025 cross-sectional study of 504 women, only 16% reported feeling safe outdoors and 60% said family restrictions or fear prevented them from going out alone."
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "79% of surveyed female commuters encountered harassment in buses and transit hubs (BRAC, 2024).",
+            "46.1% of female university students reported digital or cyber harassment compounding street risk.",
+            "Only ~30% of incidents are ever formally reported due to fear of retaliation and stigma."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Deterrence Effect on Families and Travel"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fear reshapes household economics and tourism alike. Families cancel inter-district journeys after dark, parents pull daughters out of evening tutoring, and international advisories routinely warn solo travelers. Even domestic tourism corridors such as Cox's Bazar and highway transit routes along Dhaka–Tangail saw high-profile assaults intensify family reluctance."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Conclusion: Structural Reform Over Polite Silence"
+        },
+        {
+          "type": "paragraph",
+          "text": "Safety in public space cannot be achieved through curfews on women or symbolic pink-bus quotas alone. Ending the retreat from public life requires fast-track tribunal capacity, witness protection, digital evidence modernization, survivor-centered policing, and comprehensive civic education confronting misogyny early."
+        }
+      ],
+      "changeSummary": "Initial editorial publication seeded into central repository",
+      "createdAt": "2026-10-05T08:00:00.000Z"
+    },
+    {
+      "id": "rev-post-period-v1",
+      "contentId": "post-period",
+      "versionNumber": 1,
+      "statusAtSave": "published",
+      "title": "Why Does Half the Population Bleed in Silence? The Period Chapter Classrooms Forgot to Teach",
+      "subtitle": "Every month, roughly half the people in South Asia of reproductive age navigate a normal biological cycle still treated as unmentionable.",
+      "excerpt": "Only 32% of adolescent girls in Bangladesh knew about menstruation before their first period, and just 6% of schools deliver real hygiene instruction. Breaking shorom-lojja begins with every brother, father, and partner.",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Question Nobody Asks Out Loud"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every single month, roughly half the population of reproductive age across Bangladesh and South Asia experiences menstruation—a normal, unremarkable biological process essential to human life. Yet in classrooms, households, and corner pharmacies, the subject remains wrapped in euphemism and enforced secrecy."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Shorom-Lojja: The Shame We Inherited"
+        },
+        {
+          "type": "paragraph",
+          "text": "Growing up, girls quickly learn the cultural boundary of shorom-lojja—social shame enforced not by biology, but by silence. Restrictions around kitchens, prayer spaces, bathing schedules, and speaking aloud around male relatives teach children to treat a natural cycle as something unclean or hidden."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Textbook Chapter That Exists on Paper Only"
+        },
+        {
+          "type": "paragraph",
+          "text": "Biology textbooks include reproductive health chapters, yet classrooms and coaching centers routinely skip them under the unspoken rule that untested chapters do not belong on board exams. Nationally, only 6% of schools provide structured menstrual hygiene education."
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "32% of adolescent girls knew what menstruation was before their first period (UNICEF).",
+            "69% felt frightened or distressed when it began without prior explanation.",
+            "Roughly 1 in 3 girls miss an average of 2.5 school days every month due to lack of water, locks, and disposal bins.",
+            "More than half of surveyed women in Bangladesh limit daily outdoor activity during menstruation."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Silence Actually Costs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Silence is not merely awkward—it carries measurable educational, medical, and logistical penalties. Inadequate sanitation during monsoon floods forces reliance on damp cloth and risks urinary and reproductive tract infections. Meanwhile, corner-shop supply chains still hand sanitary pads across counters wrapped in opaque black polythene or newspaper as though they were contraband."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Not a Girls' Issue: A Practical Checklist for Men"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cultural norms shift fastest when brothers, fathers, sons, and partners refuse to treat menstruation as taboo. Normalized awareness inside households turns shame into straightforward domestic care."
+        },
+        {
+          "type": "list",
+          "style": "ordered",
+          "items": [
+            "Learn the biological basics without relying on mothers or sisters to teach you in whispers.",
+            "Use the plain word without euphemism or embarrassment in front of younger relatives.",
+            "Keep emergency sanitary supplies stocked in shared household bathrooms and travel bags.",
+            "Buy pads openly at pharmacies without asking for black concealment bags.",
+            "Take severe cramps and fatigue seriously instead of dismissing discomfort as moodiness."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Last Word"
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2021 National Menstrual Hygiene Management Strategy laid clear targets for school facilities and training. Policy delivers infrastructure, but families dismantle stigma—one ordinary, unashamed conversation at a time."
+        }
+      ],
+      "changeSummary": "Initial editorial publication seeded into central repository",
+      "createdAt": "2026-09-09T10:00:00.000Z"
+    },
+    {
+      "id": "rev-post-tabs-v1",
+      "contentId": "post-tabs",
+      "versionNumber": 1,
+      "statusAtSave": "published",
+      "title": "Free Tabs for SSC Toppers: A Good Idea Bangladesh Has Failed to Execute Before — Will 2026 Be Different?",
+      "subtitle": "Reading the newly announced SSC 2026 device giveaway against the Doel laptop failure and an unresolved e-waste crisis.",
+      "excerpt": "A sudden September pledge to award devices to 116,676 SSC GPA-5 achievers revives painful memories of the Doel laptop collapse—and raises urgent questions on procurement transparency and e-waste.",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Was Actually Announced"
+        },
+        {
+          "type": "paragraph",
+          "text": "On September 1, 2026, Education Minister ANM Ehsanul Haque Milon announced at KUET that the government would distribute free tablets to all SSC 2026 GPA-5 achievers—roughly 116,676 students nationwide, down from 139,032 in 2025 as the overall pass rate dropped to 62.25%. Within hours that same evening, a Facebook clarification pivoted the pledge to laptops exclusively for \"Golden GPA-5\" scorers."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bangladesh Has Run This Experiment Before"
+        },
+        {
+          "type": "paragraph",
+          "text": "Free state hardware giveaways carry heavy historical baggage. In 2011, the state-owned Telephone Shilpa Sangstha (TSS) launched the subsidized Doel laptop initiative. Plagued by 83% early battery-failure complaints, brittle keyboards, and outdated netbook specs, production quietly wound down by 2016—leaving taxpayers questioning value for money even a decade later."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Part Nobody's Talking About Yet: E-Waste in Three Years"
+        },
+        {
+          "type": "paragraph",
+          "text": "Shipping over 100,000 low-cost consumer devices without an end-of-life recovery contract feeds directly into Bangladesh's unresolved electronic waste crisis."
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Bangladesh generates roughly 3 million tonnes of e-waste annually, growing nearly 20% each year.",
+            "Under 10% of discarded electronics are processed through formal recycling channels (VOICE / APC 2026).",
+            "Zero out of 15 surveyed manufacturers and importers operated active consumer take-back collection points.",
+            "An estimated US$200–221 million in recoverable raw materials is lost annually to informal burning and acid leaching.",
+            "Enforcement of the Hazardous Waste (E-Waste) Management Rules 2021 remains sporadic outside Dhaka."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Hardware Viability vs. The Spec Sheet That Sank Doel"
+        },
+        {
+          "type": "paragraph",
+          "text": "The earliest Doel Primary shipped with a VIA 8650 800MHz chip and 512MB RAM—unusable even for basic web browsers within two years. In 2026, any state-procured student laptop intended for coding, spreadsheets, or AI coursework requires an honest baseline: modern multi-core silicon, at least 8GB RAM (16GB preferred), and NVMe SSD storage rather than eMMC or spinning disks."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What Doing It With a Plan Would Require"
+        },
+        {
+          "type": "list",
+          "style": "ordered",
+          "items": [
+            "Open competitive tender with published minimum hardware specifications before vendor selection.",
+            "Full disclosure of unit cost, total budget allocation, and recurring maintenance funding.",
+            "Mandatory 3-year parts warranty with district-level repair centers.",
+            "Binding Extended Producer Responsibility (EPR) take-back and battery recycling clauses.",
+            "Independent pre-delivery hardware audit rather than ceremonial launch photos."
+          ]
+        }
+      ],
+      "changeSummary": "Initial editorial publication seeded into central repository",
+      "createdAt": "2026-09-09T07:00:00.000Z"
+    },
+    {
+      "id": "rev-post-collapse-v1",
+      "contentId": "post-collapse",
+      "versionNumber": 1,
+      "statusAtSave": "published",
+      "title": "The Silent Collapse",
+      "subtitle": "How the 2025 HSC Exam Debacle Exposed the Broken Foundation of Bangladesh's Education System",
+      "excerpt": "A 58.83% national pass rate—the lowest in 21 years—and a 310% surge in zero-pass colleges exposed decades of inflated grades, chronic underfunding, and coaching dependency.",
+      "bodyBlocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Shattered Illusion"
+        },
+        {
+          "type": "paragraph",
+          "text": "For two decades, rising pass rates and record GPA-5 counts reassured policymakers that public secondary education was moving forward. The 2025 Higher Secondary Certificate (HSC) results shattered that narrative: the national pass rate fell to 58.83%—its lowest point in 21 years—leaving more than half a million candidates unsuccessful."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Anatomy of a Debacle: 2025 by the Numbers"
+        },
+        {
+          "type": "table",
+          "caption": "HSC 2025 general education board performance compared against recent historical baselines.",
+          "headers": [
+            "Metric",
+            "Prior Baseline",
+            "2025 Result",
+            "Verified Impact"
+          ],
+          "rows": [
+            [
+              "National Pass Rate",
+              "~75% – 80% (varies)",
+              "58.83%",
+              "Lowest in 21 years; 41.17% of candidates failed."
+            ],
+            [
+              "GPA-5 Achievers (General)",
+              "131,376 (2024)",
+              "63,219",
+              "A drop of 68,157 top-tier scores year-on-year."
+            ],
+            [
+              "100% Pass Institutions",
+              "1,388",
+              "345",
+              "Sharp collapse in uniformly passing colleges."
+            ],
+            [
+              "Zero-Pass Institutions",
+              "65",
+              "202",
+              "More than triple the colleges with zero passing students."
+            ]
+          ]
+        },
+        {
+          "type": "trend",
+          "title": "General HSC Pass Rate Trajectory",
+          "metricValue": "58.83%",
+          "metricLabel": "2025 National Pass Rate (21-Year Low)",
+          "points": [
+            80,
+            78,
+            79,
+            75,
+            76,
+            70,
+            65,
+            58.83
+          ],
+          "labels": [
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "sourceNote": "Directional trajectory from historical ~75–80% band down to 58.83% in 2025."
+        },
+        {
+          "type": "quote",
+          "text": "This is the worst result in 21 years. It is frightening for our future. We need to discuss honestly why this is happening.",
+          "attribution": "Sr. Shikha Laetitia Gomes, Principal of Holy Cross College"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why the System Failed the Class of 2025"
+        },
+        {
+          "type": "paragraph",
+          "text": "Three immediate shocks collided inside the exam halls: strict gatekeeper grading in English and ICT, unaddressed learning loss carried forward from shortened pandemic syllabi, and repeated calendar disruptions caused by monsoon flooding in Chattogram and nationwide political upheaval."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Deeper Structural Rot"
+        },
+        {
+          "type": "paragraph",
+          "text": "Beneath exam-year shocks lies chronic fiscal starvation and coaching dependency. Against UNESCO's recommended 4%–6% of GDP for education, Bangladesh allocates roughly 1.8% and spends closer to 1.3%—with 80%–90% absorbed by recurrent salaries before a single lab or rural library is equipped. Meanwhile, university admission tests still reject 91.5% of applicants educated under rote-memorization guidebooks."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to Save Our Future: Radical Reform"
+        },
+        {
+          "type": "list",
+          "style": "ordered",
+          "items": [
+            "Enforce bans on commercial note-guidebooks and dismantle shadow coaching dependency inside schools.",
+            "Transition from high-stakes memorization finals toward continuous classroom assessment.",
+            "Elevate teacher compensation, subject training, and rural posting parity across districts.",
+            "Stabilize the academic calendar so floods and disruptions trigger structured recovery, not syllabus truncation."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Editorial Summary",
+          "text": "Without structural investment in classrooms and teacher quality, Bangladesh risks becoming a nation rich in certificates yet bankrupt in intellect.",
+          "tone": "verdigris"
+        }
+      ],
+      "changeSummary": "Initial editorial publication seeded into central repository",
+      "createdAt": "2026-07-09T08:00:00.000Z"
+    }
+  ],
+  "syncEvents": [
+    {
+      "seq": 1,
+      "entityType": "content",
+      "entityId": "post-movement",
+      "slug": "the-country-half-its-people-cannot-freely-move-through",
+      "eventType": "upsert",
+      "version": 1,
+      "occurredAt": "2026-10-05T08:00:00.000Z"
+    },
+    {
+      "seq": 2,
+      "entityType": "content",
+      "entityId": "post-period",
+      "slug": "why-does-half-the-population-bleed-in-silence",
+      "eventType": "upsert",
+      "version": 1,
+      "occurredAt": "2026-09-09T10:00:00.000Z"
+    },
+    {
+      "seq": 3,
+      "entityType": "content",
+      "entityId": "post-tabs",
+      "slug": "free-tabs-for-ssc-toppers",
+      "eventType": "upsert",
+      "version": 1,
+      "occurredAt": "2026-09-09T07:00:00.000Z"
+    },
+    {
+      "seq": 4,
+      "entityType": "content",
+      "entityId": "post-collapse",
+      "slug": "the-silent-collapse",
+      "eventType": "upsert",
+      "version": 1,
+      "occurredAt": "2026-07-09T08:00:00.000Z"
+    }
+  ],
+  "messages": [],
+  "lastSeq": 4
+}

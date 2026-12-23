@@ -1,0 +1,6 @@
+{
+  "name": "Alter",
+  "description": "Independent dispatches and essays on education, society, policy, and culture in Bangladesh and South Asia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
