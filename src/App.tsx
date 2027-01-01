@@ -2,10 +2,10 @@ import React, { Suspense, useCallback, useEffect, useState } from 'react';
 import {
   CATEGORY_META,
   getEssayBySlug,
-  SITE_META,
   SORTED_ESSAYS,
   type EssayCategory,
 } from './data/essays';
+import { getRouteMeta, SITE_URL } from './data/routeMeta';
 import { TopMasthead } from './components/b3/TopMasthead';
 import { MobileTabBar } from './components/b3/MobileTabBar';
 import { SiteFooter } from './components/b3/SiteFooter';
@@ -71,8 +71,11 @@ const getInitialRoute = (): RouteInfo => ({
   search: window.location.search || '',
 });
 
-const updateDocumentMeta = (title: string, description: string) => {
+const updateDocumentMeta = (title: string, description: string, pathname: string) => {
   document.title = title;
+  const url = SITE_URL + pathname;
+  document.querySelector('link[rel="canonical"]')?.setAttribute('href', url);
+  document.querySelector('meta[property="og:url"]')?.setAttribute('content', url);
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute('content', description);
   const ogTitle = document.querySelector('meta[property="og:title"]');
@@ -215,33 +218,8 @@ function AppShell() {
 
   // Dynamic document metadata per route
   useEffect(() => {
-    if (pathname === '/') {
-      updateDocumentMeta(`${SITE_META.name} — Independent Dispatches & Essays`, SITE_META.tagline);
-    } else if (pathname === '/journal') {
-      updateDocumentMeta(`Journal Archive — ${SITE_META.name}`, SITE_META.tagline);
-    } else if (pathname.startsWith('/topics/')) {
-      const cat = pathname.replace('/topics/', '') as EssayCategory;
-      if (cat in CATEGORY_META) {
-        updateDocumentMeta(
-          `${CATEGORY_META[cat].label} — ${SITE_META.name}`,
-          CATEGORY_META[cat].description
-        );
-      } else {
-        updateDocumentMeta(`Not Found — ${SITE_META.name}`, SITE_META.tagline);
-      }
-    } else if (activeEssay) {
-      updateDocumentMeta(`${activeEssay.shortTitle} — ${SITE_META.name}`, activeEssay.excerpt);
-    } else if (pathname === '/about') {
-      updateDocumentMeta(`About — ${SITE_META.name}`, SITE_META.subTagline);
-    } else if (pathname === '/contact') {
-      updateDocumentMeta(`Contact — ${SITE_META.name}`, 'Write to the Alter editorial desk.');
-    } else if (pathname === '/privacy') {
-      updateDocumentMeta(`Privacy Policy — ${SITE_META.name}`, 'Privacy disclosures for Alter.');
-    } else if (pathname === '/terms') {
-      updateDocumentMeta(`Terms of Use — ${SITE_META.name}`, 'Terms of use for Alter.');
-    } else {
-      updateDocumentMeta(`404 — ${SITE_META.name}`, 'This dispatch could not be found.');
-    }
+    const { title, description } = getRouteMeta(pathname, activeEssay);
+    updateDocumentMeta(title, description, pathname);
   }, [pathname, activeEssay]);
 
   const renderPage = () => {
@@ -339,7 +317,7 @@ function AppShell() {
       <SiteFooter onNavigate={navigate} />
       <ScrollIndicator routeKey={route.pathname + route.search} />
       <MobileTabBar currentPath={pathname} onNavigate={navigate} />
-      <CursorNegativeLens />
+      {!pathname.startsWith('/essays/') && <CursorNegativeLens />}
       <AmbientSeasonalSnow />
       <SeasonalFlurryOverlay />
       <SeasonalWishToast />
