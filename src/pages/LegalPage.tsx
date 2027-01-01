@@ -37,7 +37,12 @@ export const LegalPage: React.FC<LegalPageProps> = ({ doc }) => {
                 When you submit the Contact form, your name, email address, and message are transmitted over HTTPS via <strong>Web3Forms</strong>, a third-party form-delivery processor, solely so our editors can respond. Do not submit sensitive personal identification numbers through the public contact form.
               </p>
 
-              <h2>3. External Links & Sources</h2>
+              <h2>3. Web Fonts (Google Fonts)</h2>
+              <p>
+                Typefaces on this site are loaded from Google Fonts. When a page loads, your browser connects to Google&rsquo;s servers, which receive technical details such as your IP address and browser type.
+              </p>
+
+              <h2>4. External Links & Sources</h2>
               <p>
                 Alter essays link to external newsrooms, government portals, and research bodies. Those websites maintain their own privacy policies and terms.
               </p>

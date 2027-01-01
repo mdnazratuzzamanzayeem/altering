@@ -2,7 +2,7 @@ import walkwayMonoImg from '../assets/images/walkway-mono.webp';
 import examPapersImg from '../assets/images/exam-papers.webp';
 import tabsExplodedImg from '../assets/images/tabs-exploded.webp';
 import periodCrescentImg from '../assets/images/period-crescent.webp';
-import silentCollapseExtendedImg from '../assets/images/silent_collapse_extended_1797995048020.jpg';
+import silentCollapseExtendedImg from '../assets/images/silent-collapse.webp';
 
 export type EssayCategory = 'society' | 'policy' | 'education';
 export type VisualMode = 'photo' | 'illustration' | 'monochrome';
